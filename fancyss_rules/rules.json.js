@@ -7,10 +7,10 @@
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-09 12:19",
-    "md5": "21b3100f17695718bc4e2482e270cdc8",
-    "count": "3859",
-    "count_ip": "282307546",
+    "date": "2026-12-10 16:34",
+    "md5": "89dcb293fcdc963409aa1542dc344d4f",
+    "count": "3858",
+    "count_ip": "282307036",
     "source": "misakaio",
     "url": "https://github.com/misakaio/chnroutes2/blob/master/chnroutes.txt"
   },
@@ -25,10 +25,10 @@
   },
   "chnroute3": {
     "name": "chnroute3.txt",
-    "date": "2026-12-09 12:19",
-    "md5": "7939c32b31f299678be5517981369027",
-    "count": "4315",
-    "count_ip": "285791816",
+    "date": "2026-12-10 16:34",
+    "md5": "06a5204ff8060bc3788049dba1f91f84",
+    "count": "4313",
+    "count_ip": "285791820",
     "source": "apnic",
     "url": "http://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest"
   },
