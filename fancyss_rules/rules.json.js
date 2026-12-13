@@ -25,18 +25,18 @@
   },
   "chnroute3": {
     "name": "chnroute3.txt",
-    "date": "2026-12-10 16:34",
-    "md5": "06a5204ff8060bc3788049dba1f91f84",
-    "count": "4313",
-    "count_ip": "285791820",
+    "date": "2026-12-13 16:11",
+    "md5": "d76b97f3485afc3155b9178887fb72e5",
+    "count": "4304",
+    "count_ip": "285789278",
     "source": "apnic",
     "url": "http://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest"
   },
   "cdn_china": {
     "name": "cdn.txt",
-    "date": "2026-12-12 18:17",
-    "md5": "31a9ccb958bdf2417a4cad30317f49ca",
-    "count": "108187"
+    "date": "2026-12-13 16:11",
+    "md5": "03ea0e5b3e6961ab0be9c7d217445ecf",
+    "count": "108149"
   },
   "apple_china": {
     "name": "apple_china.txt",
