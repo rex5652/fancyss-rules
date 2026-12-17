@@ -7,10 +7,10 @@
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-16 16:59",
-    "md5": "709312d79eadb245d5ef2afb7dfbd580",
-    "count": "3850",
-    "count_ip": "282327020",
+    "date": "2026-12-17 09:05",
+    "md5": "88dad6d1cb09b628ba358a401c4c10d4",
+    "count": "3849",
+    "count_ip": "282325998",
     "source": "misakaio",
     "url": "https://github.com/misakaio/chnroutes2/blob/master/chnroutes.txt"
   },
@@ -25,18 +25,18 @@
   },
   "chnroute3": {
     "name": "chnroute3.txt",
-    "date": "2026-12-16 16:59",
-    "md5": "c7e3e065fcf57b1ec0b86be10b2cd0a3",
-    "count": "4299",
-    "count_ip": "285782120",
+    "date": "2026-12-17 09:05",
+    "md5": "ab7459bf7fde25e52d221669bffa2e9a",
+    "count": "4300",
+    "count_ip": "285782886",
     "source": "apnic",
     "url": "http://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest"
   },
   "cdn_china": {
     "name": "cdn.txt",
-    "date": "2026-12-15 22:48",
-    "md5": "4d250ef7af3a3ddf808aad1a846a56c4",
-    "count": "108067"
+    "date": "2026-12-17 09:05",
+    "md5": "bf81286cd73761b1e2239fa94bdc683b",
+    "count": "108156"
   },
   "apple_china": {
     "name": "apple_china.txt",
