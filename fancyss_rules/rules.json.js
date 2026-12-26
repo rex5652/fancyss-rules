@@ -1,16 +1,16 @@
 {
   "gfwlist": {
     "name": "gfwlist.conf",
-    "date": "2026-12-16 16:59",
-    "md5": "de76d1e9fda9ca133fbe625d3efca4c3",
-    "count": "5062"
+    "date": "2026-12-27 07:00",
+    "md5": "c77a04f9f1b80dd794ebc4eade0d8564",
+    "count": "5061"
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-26 07:33",
-    "md5": "f3a2fce44f19621927c5660e3ad067cb",
-    "count": "3859",
-    "count_ip": "282335194",
+    "date": "2026-12-27 07:00",
+    "md5": "a75bce503a8751f974974a4a609dc861",
+    "count": "3860",
+    "count_ip": "282335448",
     "source": "misakaio",
     "url": "https://github.com/misakaio/chnroutes2/blob/master/chnroutes.txt"
   },
@@ -25,10 +25,10 @@
   },
   "chnroute3": {
     "name": "chnroute3.txt",
-    "date": "2026-12-25 07:47",
-    "md5": "10f14ad141dc880748530fd7577a326d",
-    "count": "4294",
-    "count_ip": "285663602",
+    "date": "2026-12-27 07:00",
+    "md5": "218467b1e5b5cb4a3d31f847566bdcc2",
+    "count": "4301",
+    "count_ip": "285794404",
     "source": "apnic",
     "url": "http://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest"
   },
